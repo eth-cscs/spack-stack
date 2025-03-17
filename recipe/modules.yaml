@@ -44,6 +44,6 @@ modules:
         gcc: '{name}/{version}'
         cray-mpich: 'cray-mpich-binary/{version}'
         python: '{name}/{version}'
-        hdf5%gcc~mpi: '{name}/{version}-serial-{compiler.name}'
+        hdf5~mpi %gcc: '{name}/{version}-serial-{compiler.name}'
         netcdf-c~mpi: '{name}/{version}-serial-{compiler.name}'
         netcdf-fortran^netcdf-c~mpi: '{name}/{version}-serial-{compiler.name}'

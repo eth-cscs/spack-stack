@@ -5,10 +5,10 @@ spack:
   concretizer:
     unify: when_possible
   specs:
-  - cray-mpich@8.1.18.4%nvhpc +cuda
-  - osu-micro-benchmarks@5.9%nvhpc +cuda cuda_arch=80
-  - eccodes@2.25.0%nvhpc +tools +fortran +aec +openmp jp2k=jasper
-  - eccodes@2.19.1%nvhpc +tools +fortran +aec +openmp jp2k=jasper
+  - cray-mpich@8.1.18.4 +cuda %nvhpc
+  - osu-micro-benchmarks@5.9 +cuda cuda_arch=80 %nvhpc
+  - eccodes@2.25.0 +tools +fortran +aec +openmp jp2k=jasper %nvhpc
+  - eccodes@2.19.1 +tools +fortran +aec +openmp jp2k=jasper %nvhpc
   - netcdf-c@4.8.1%nvhpc
   - netcdf-fortran@4.5.4%nvhpc
   - openblas@0.3.21%nvhpc
